@@ -5,6 +5,7 @@ node_modules/
 .pnp
 .pnp.js
 .yarn/
+yarn.lock
 
 # Local env files
 .env
